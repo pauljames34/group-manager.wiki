@@ -34,5 +34,8 @@ From there on I've done everything in Ubuntu
 
    [https://nextjs.org/docs](https://nextjs.org/docs)
 
+   For example:
+
    > npx create-next-app@latest --typescript
 
+   (you are prompted for project name etc...)
