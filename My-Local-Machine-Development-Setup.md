@@ -8,9 +8,10 @@ Here's how I set up my Windows 11 Machine to produce this repo.
 
    [https://ubuntu.com/wsl](https://ubuntu.com/wsl)
 
-3. Install Visual Studio .code
+3. Install Visual Studio .code (following the instructions for getting it working on WSL)
 
-  [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+   [https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode)
+
 
 ***
 
