@@ -25,15 +25,14 @@ From there on I've done everything in Ubuntu
 
 3. Create a projects folder and move into it
 
-> mkdir projects
+   > mkdir projects
 
-> cd projects
-
-
+   > cd projects
 
 
-## Using Ubuntu I did an Automatic set up of a Typescript project in Next.js.
+4. Using Ubuntu I did an Automatic set up of a Typescript project in Next.js.
 
-npx create-next-app@latest --typescript
+   [https://nextjs.org/docs](https://nextjs.org/docs)
 
-https://nextjs.org/docs
+   > npx create-next-app@latest --typescript
+
