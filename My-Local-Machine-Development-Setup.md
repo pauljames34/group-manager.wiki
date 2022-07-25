@@ -39,3 +39,7 @@ From there on I've done everything in Ubuntu
    > npx create-next-app@latest --typescript
 
    (you are prompted for project name etc...)
+
+At this stage you should have a working next.js website up in a browser on your local machine.
+
+Next I pushed it to [https://github.com/](https://github.com/).
