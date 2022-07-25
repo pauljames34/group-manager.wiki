@@ -26,6 +26,7 @@ From there on I've done everything in Ubuntu
 3. Create a projects folder and move into it
 
 > mkdir projects
+
 > cd projects
 
 
